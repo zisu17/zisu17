@@ -19,15 +19,4 @@
 </picture>
 </p>
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/posts-dark.svg" />
-  <img src="./assets/posts-light.svg" width="100%" alt="Latest Blog Posts — $ tail -n 3 ~/blog/posts" />
-</picture>
-</p>
-
-<!-- BLOG-POST-LIST:START -->
-<p><a href="https://zisu17.github.io/dev/korean-taxlaw-mcp-design/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/post-1-dark.svg" /><img src="./assets/post-1-light.svg" width="33.33%" alt="2026.12.15 — [세법MCP] korean-taxlaw-mcp: 국세청 예규와 지방세 자료를 조회하는 세법 MCP 서버 설계" /></picture></a><a href="https://zisu17.github.io/data/text2sql-study-retrospective/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/post-2-dark.svg" /><img src="./assets/post-2-light.svg" width="33.33%" alt="2026.12.10 — [Text2SQL] Text-to-SQL 분석 에이전트 개발 스터디 회고" /></picture></a><a href="https://zisu17.github.io/dev/microduck-locomotion-reinforcement-learning/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/post-3-dark.svg" /><img src="./assets/post-3-light.svg" width="33.33%" alt="2026.11.30 — [Robotics] MicroDuck의 보행 제어와 강화학습" /></picture></a></p>
-<!-- BLOG-POST-LIST:END -->
-
 <p><a href="https://zisu17.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-blog-dark.svg" /><img src="./assets/footer-blog-light.svg" width="50%" alt="Tech Blog — zisu17.github.io" /></picture></a><a href="https://hub.docker.com/u/zisu17"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-docker-dark.svg" /><img src="./assets/footer-docker-light.svg" width="50%" alt="Docker Hub — hub.docker.com/u/zisu17" /></picture></a></p>
