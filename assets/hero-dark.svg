@@ -1,26 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Son Jisu — Data Engineer">
-<style>
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{from{transform:scale(1);opacity:.55}to{transform:scale(3.4);opacity:0}}
-@keyframes type{0%{transform:translateX(0)}20%,100%{transform:translateX(175px)}}@keyframes blink{50%{opacity:0}}
-.o1{transform-origin:690px 120px;animation:spin 40s linear infinite}.o2{transform-origin:690px 120px;animation:spin 60s linear infinite reverse}
-.c1{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite reverse}
-.pu{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
-.cv{transform:translateX(175px);animation:type 6s ease-out both}.bl{animation:blink 1s steps(1) infinite}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.pu,.bl{opacity:0}}
-</style>
-<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
-<text x="2" y="48" font-size="14" fill="#9198A1"><tspan fill="#F0883E">~</tspan> $ whoami</text>
-<text x="2" y="163" font-size="18" font-weight="700" fill="#F0883E">›</text>
-</g>
-<g font-family="Pretendard,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
-<text x="0" y="114" font-size="62" font-weight="800" letter-spacing="-2" fill="#F0F6FC">Son Jisu<tspan fill="#F0883E">.</tspan></text>
-<text x="30" y="163" font-size="20" font-weight="600" fill="#C9D1D9">Data Engineer</text>
-<g class="cv"><rect x="29" y="138" width="174" height="34" fill="#0D1117"/><rect class="bl" x="29" y="144" width="2.5" height="24" fill="#F0883E"/></g>
-<circle cx="6" cy="203" r="3.5" fill="#F0883E"/><text x="18" y="208" font-size="14" fill="#9198A1">Data Engineering · AI-Ready Data</text>
-</g>
-<circle cx="690" cy="120" r="56" fill="none" stroke="#30363D" stroke-dasharray="3 5"/>
-<circle cx="690" cy="120" r="100" fill="none" stroke="#30363D" stroke-dasharray="1 6" stroke-linecap="round"/>
-<circle class="pu" cx="690" cy="120" r="9" fill="#F0883E" opacity=".3"/><circle cx="690" cy="120" r="9" fill="#F0883E"/>
-<g class="o1"><g class="c1"><rect x="663.5" y="53" width="53" height="22" rx="11" fill="#3A2416" stroke="#F0883E"/><text x="690" y="68" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#F5A26B">Spark</text></g><g class="c1"><rect x="705" y="137" width="67" height="22" rx="11" fill="#3A2416" stroke="#F0883E"/><text x="738.5" y="152" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#F5A26B">Iceberg</text></g><g class="c1"><rect x="608" y="137" width="67" height="22" rx="11" fill="#3A2416" stroke="#F0883E"/><text x="641.5" y="152" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#F5A26B">Airflow</text></g></g>
-<g class="o2"><circle cx="776.6" cy="70" r="5" fill="#F0883E" opacity="1"/><circle cx="756.9" cy="45.7" r="3.5" fill="#F0883E" opacity="0.6"/><circle cx="736.9" cy="31.7" r="2.5" fill="#F0883E" opacity="0.35"/><circle cx="603.4" cy="170" r="4" fill="#F0883E" opacity="0.8"/><circle cx="619.3" cy="190.7" r="2.5" fill="#F0883E" opacity="0.4"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="184" viewBox="0 0 880 184" role="img" aria-label="Son Jisu — Data Engineer"><style>@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{from{transform:scale(1);opacity:.5}to{transform:scale(3);opacity:0}}@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}.o1{transform-origin:720px 92px;animation:spin 40s linear infinite}.o2{transform-origin:720px 92px;animation:spin 60s linear infinite reverse}.c1{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite reverse}.pu{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}.type{animation:reveal 1.8s steps(13,end) both}@media(prefers-reduced-motion:reduce){*{animation:none!important}.pu{opacity:0}}</style>
+<text x="2" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#9198A1"><tspan fill="#F0883E">~</tspan> $ whoami</text>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<text x="0" y="99" font-size="62" font-weight="800" letter-spacing="-2" fill="#F0F6FC">Son Jisu<tspan fill="#F0883E">.</tspan></text>
+<circle cx="6" cy="136" r="3.5" fill="#F0883E"/><text class="type" x="18" y="142" font-size="18" font-weight="700" fill="#C9D1D9">Data Engineer</text></g>
+<circle cx="720" cy="92" r="48" fill="none" stroke="#30363D" stroke-dasharray="3 5"/><circle cx="720" cy="92" r="81" fill="none" stroke="#30363D" stroke-dasharray="1 6" stroke-linecap="round"/><circle class="pu" cx="720" cy="92" r="9" fill="#F0883E" opacity=".3"/><circle cx="720" cy="92" r="9" fill="#F0883E"/>
+<g class="o1"><g class="c1"><rect x="693.5" y="33" width="53" height="22" rx="11" fill="#3A2416" stroke="#F0883E"/><text x="720" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#F5A26B">Spark</text></g><g class="c1"><rect x="728.1" y="105" width="67" height="22" rx="11" fill="#3A2416" stroke="#F0883E"/><text x="761.6" y="120" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#F5A26B">Iceberg</text></g><g class="c1"><rect x="644.9" y="105" width="67" height="22" rx="11" fill="#3A2416" stroke="#F0883E"/><text x="678.4" y="120" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#F5A26B">Airflow</text></g></g>
+<g class="o2"><circle cx="790" cy="51" r="5" fill="#F0883E" opacity="1"/><circle cx="774" cy="32" r="3.5" fill="#F0883E" opacity="0.6"/><circle cx="755" cy="19" r="2.5" fill="#F0883E" opacity="0.35"/><circle cx="650" cy="133" r="4" fill="#F0883E" opacity="0.8"/><circle cx="663" cy="149" r="2.5" fill="#F0883E" opacity="0.4"/></g></svg>

@@ -26,5 +26,6 @@ jobs:
         with:
           feed_list: 'https://zisu17.github.io/feed.xml'
           max_post_count: 3
-          template: '$newline- `$date` [$title]($url)'
+          template: '- `$date` [$title]($url)$newline'
+          tag_post_pre_newline: true
           date_format: 'yyyy.mm.dd'
