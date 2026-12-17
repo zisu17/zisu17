@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="Tech stack: Python, SQL, Spark, Hadoop, Airflow, Kafka, SeaTunnel, NiFi, Debezium, PostgreSQL, Citus, Oracle, MongoDB, Elasticsearch, Iceberg, DuckDB, dbt, Superset, Neo4j, MCP, Django, FastAPI, RabbitMQ, Docker, Git, GitHub, GitLab" />
+  <img src="./assets/stack-light.svg" width="100%" alt="Tech stack: Python, SQL, Spark, Hadoop, Kafka, SeaTunnel, Airflow, NiFi, Debezium, dbt, DuckDB, Superset, FastAPI, Django, Iceberg, PostgreSQL, Citus, Oracle, MongoDB, Elasticsearch, RabbitMQ, Neo4j, MCP, Docker, Git, GitHub, GitLab" />
 </picture>
 
 <br /><br />
