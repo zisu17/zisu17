@@ -54,10 +54,10 @@
 </a>
 <!-- BLOG-POST-LIST:END -->
 
-<p align="right"><a href="https://zisu17.github.io/">View all posts →</a></p>
+<br />
 
 <p align="center">
-  <a href="https://zisu17.github.io/">Blog</a>
-  &nbsp;·&nbsp;
-  <a href="https://hub.docker.com/u/zisu17">Docker Hub</a>
+  <a href="https://zisu17.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-blog-dark.svg" /><img src="./assets/footer-blog-light.svg" width="220" alt="Tech Blog — View all posts" /></picture></a>
+  &nbsp;
+  <a href="https://hub.docker.com/u/zisu17"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-docker-dark.svg" /><img src="./assets/footer-docker-light.svg" width="220" alt="Docker Hub — Container images" /></picture></a>
 </p>
